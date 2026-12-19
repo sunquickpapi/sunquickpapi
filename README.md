@@ -88,10 +88,10 @@ I like building apps and AI that work for everyone, from skin analysis that's fa
 **Recently shipped**
 
 <!--RECENT:START-->
+- 🚀 Pushed to [PORTFOLIO](https://github.com/sunquickpapi/PORTFOLIO) <sub>· 18 Dec</sub>
 - 🚀 Pushed to [PORTFOLIO](https://github.com/sunquickpapi/PORTFOLIO) <sub>· 16 Dec</sub>
 - 🚀 Pushed to [calm-call](https://github.com/sunquickpapi/calm-call) <sub>· 16 Dec</sub>
 - 🚀 Pushed to [TicketMaker](https://github.com/sunquickpapi/TicketMaker) <sub>· 14 Dec</sub>
 - 🚀 Pushed to [calm-call](https://github.com/sunquickpapi/calm-call) <sub>· 14 Dec</sub>
 - 🚀 Pushed to [TicketMaker](https://github.com/sunquickpapi/TicketMaker) <sub>· 13 Dec</sub>
-- 🚀 Pushed to [calm-call](https://github.com/sunquickpapi/calm-call) <sub>· 13 Dec</sub>
 <!--RECENT:END-->
